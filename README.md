@@ -1,0 +1,2 @@
+# Pacnam game in C
+
